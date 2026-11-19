@@ -26,6 +26,28 @@ We will evaluate root-cause identification only where the cause has been indepen
 
 The first release will analyze recorded runs. Live monitoring, automatic remediation, and demonstrated recovery of wasted GPU spend are later extensions.
 
+### Questions an operator can ask
+
+Dr. GPU is intended to help ML engineers and GPU cloud operators investigate changes in recorded workloads. The following questions define the initial question set. Answers should cite the measured signals and interval, distinguish observations from hypotheses, and identify missing evidence.
+
+1. **What changed around this time, and by how much?** Summarize the signals that shifted, their before-and-after values and units, and whether the change was abrupt, gradual, or intermittent.
+2. **When did the abnormal behavior start, how long did it last, and did it recur?** Locate the interval or intervals and report duration and recurrence.
+3. **Is this behavior abnormal, or does it match a normal workload phase such as warm-up, checkpointing, or evaluation?** Compare with phase markers or a matched healthy run when available, and describe uncertainty when they are absent.
+4. **Which GPU or node is affected? Is the issue isolated or shared?** Identify affected entities and compare deviations when per-device telemetry and comparable peers are available.
+5. **How much slower is this run than a healthy run of the same workload?** Compare throughput or step time against a suitable baseline. If these application metrics are unavailable, report telemetry changes without claiming a measured slowdown.
+6. **What changed before throughput dropped?** Build a timeline of GPU and host signals leading up to the slowdown, accounting for sampling resolution and gaps.
+7. **Why is the job slow even though GPU utilization is high?** Compare performance metrics with available GPU and host signals, offer plausible explanations, and suggest measurements that would distinguish them.
+8. **Why are the GPUs repeatedly going idle? Could they be waiting for data?** Check whether idle periods align with host CPU pressure, storage activity, input delays, or workload phases. Recommend checks such as input queue depth or batch-fetch time when those measurements are absent.
+9. **Is the GPU overheating or being power-limited?** Examine temperature, power, clocks, performance, throttle flags, and configured limits where available.
+10. **Is one worker holding up the distributed job, or could the network be involved?** Compare per-worker step times and communication metrics when matched worker traces are available.
+11. **Why did the job stop making progress while it still appeared to be running?** Report the last observed progress and subsequent host and GPU activity, then identify relevant job or worker logs to inspect.
+12. **Why did the job fail or disappear? Could it be an out-of-memory error, reset, or preemption?** Summarize the last observed activity and any corroborating application, GPU, or scheduler events. Telemetry ending alone only shows that samples stopped arriving.
+13. **Did the job recover after a restart or configuration change?** Compare matched periods before and after the change, including time to resume, return to baseline, and recurrence.
+14. **Is the GPU idle, or did telemetry collection stop?** Distinguish recorded zero values from stale or missing channels, and report which entities and intervals have enough data to assess.
+15. **What should I check next to confirm the likely explanation?** Give prioritized follow-up measurements or inspections and explain what each could confirm or rule out.
+
+The initial demo should prioritize measured-change description, interval localization, normal-phase comparison, performance comparison, telemetry-gap identification, and evidence-based next checks. A controlled input-delay capture can support an input-starvation investigation. Questions about distributed stragglers, job failure, and recovery need worker traces, application progress, scheduler events, or before-and-after captures to answer well. Public telemetry can support diagnostic hypotheses, while causal claims require independently verified causes.
+
 ## 2. Dataset strategy
 
 We will start with a small subset rather than making full-data processing a prerequisite. Published sizes below describe source downloads or repository storage, not the size of our final training set. Sources were checked on **19 November 2026**.
