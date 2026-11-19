@@ -1,0 +1,146 @@
+Skip to the challenge
+TimeNet
+The challenge
+Key dates
+FAQ
+Join Discord ↗
+Join the hackathon
+Help build the
+next frontier of AI
+AI learned to see with shared image data. TimeNet brings time-series data together to help AI understand how the world changes.
+
+Join the hackathon
+Find teammates
+TimeNet Online Hackathon
+November 2026, Round 1 closes Nov 22
+Online
+Teams of 2–4
+Turn sound on
+Pause motion
+ORGANIZED BY
+ETH Zürich, Agentic Systems Lab
+PARTNERS
+Nebius
+01 /
+The challenge
+Turn time-series data into real-world impact
+Pick a time-series problem, onboard a dataset in TimeNet format, then train or fine-tune a Temporal AI Model (e.g. OpenTSLM) to explore what it can do.
+
+Choose any use case, from forecasting and classification to explanation, reasoning and beyond.
+
+What could you build?
+01 / Industry
+Industrial manufacturing equipment
+Catch faults before failure
+Detect early warning signs in sensor data to help maintenance teams prevent breakdowns and costly downtime.
+
+02 / Energy
+Wind turbine over water
+Improve wind turbine performance
+Spot inefficiencies in operational data to help operators reduce energy losses and get more from each turbine.
+
+03 / Healthcare
+Heart monitor displaying ECG signals
+Classify heartbeat patterns
+Train a model to classify ECG patterns and help researchers better understand unusual heart rhythms.
+
+Have another idea? Build in any domain.
+
+From data to a working model
+01 /
+Choose your problem and data
+Pick a use case, consider who it could help and find a relevant time-series dataset, or bring your own.
+
+02 /
+Bring it into TimeNet
+Onboard your dataset in TimeNet format, with the signals, metadata and annotations your task needs.
+
+03 /
+Train or fine-tune a TSLM
+Build for your chosen task, evaluate on held-out data and share your results.
+
+04 /
+Show what you’ve built
+Share a demo, pitch, website or another format. Explain what works, its limitations and how someone could benefit from it.
+
+TimeNet GitHub
+Quickstart
+Join Discord
+↗
+02 /
+Key dates
+NOVEMBER 2026, ROUND 1
+Nov 11
+Launch date.
+
+Nov 22
+Round 1 submissions close.
+
+Next
+More rounds to come. Follow Discord for updates.
+
+Submissions close at 11:59 p.m. PST (UTC−8). Judging takes place the following Monday.
+
+03 /
+Credits & prizes
+Two weeks to build. More rounds to come.
+
+Nebius
+Builder and prize compute credits
+$100 or $500
+
+A Nebius voucher for your team, one per team, per round. Applications are reviewed on a rolling basis, based on your idea’s potential and credit availability.
+
+Apply for credits
+Nebius AI Builder Program
+↗
+Prize credits
+Starting at
+$25,000*
+
+For winning teams.
+
+* T&C apply.
+
+Prize credits
+Starting at
+$25,000*
+
+For winning teams.
+
+* T&C apply.
+
+Prizes
+Round winners and overall winner
+
+More rounds and prizes to come, and teams can win more than once.
+
+04 /
+FAQ
+Ask in Discord
+How do I join?
+Register and join Discord. Start with GitHub and the quickstart.
+
+Registration is required for everyone.
+
+Do I need a team?
+What can I build?
+Can I get credits?
+How do the rounds work?
+What are the prizes?
+What do I submit?
+How will projects be judged?
+Can I enter an existing project?
+Will you share my project?
+Where can I get help?
+
+Let’s get building.
+Join the hackathon
+Submit your project
+ORGANIZED BY
+ETH Zürich, Agentic Systems Lab
+PARTNERS
+Nebius
+© 2026 TIMENET
+X
+LinkedIn

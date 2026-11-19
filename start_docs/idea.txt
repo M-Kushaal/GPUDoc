@@ -1,0 +1,17 @@
+We’re building Dr. GPU, a diagnostic AI assistant that interprets multivariate GPU telemetry to help cloud operators and ML engineers investigate performance degradation. By analyzing temporal relationships across utilization, temperature, power consumption, clock speeds and training throughput, it will identify GPUs that diverge from their peers, trace the progression of slowdowns and generate evidence-backed hypotheses about potential bottlenecks. We’ll use TimeNet to standardize telemetry datasets and fine-tune a TSLM on aligned traces, operational questions and their explanations, evaluating its ability to localize anomalies and explain performance changes across unseen workloads.
+Reveal GPU Telemetry (https://huggingface.co/datasets/subsetchen/RevealTelemetryDatasetforMLInfraProfilingAnomalyDetection)
+Marconi100 Telemetry (https://zenodo.org/records/7541722)
+Alibaba GPU Cluster Trace 2020 (https://github.com/alibaba/clusterdata/tree/master/cluster-trace-gpu-v2020)
+subsetchen/RevealTelemetryDatasetforMLInfraProfilingAnomalyDetectio...
+Dataset. Explore, preview and download it on Hugging Face.
+subsetchen/RevealTelemetryDatasetforMLInfraProfilingAnomalyDetectio...
+Zenodo
+M100 dataset: time-aggregated data for anomaly detection
+This entry is a part of a larger data set collected from the most recent Tier-0 supercomputer hosted at CINECA (Marconi100,…
+Image
+GitHub
+clusterdata/cluster-trace-gpu-v2020 at master · alibaba/clusterdata
+cluster data collected from production clusters in Alibaba for cluster management research - alibaba/clusterdata
+JKs tea name\
+team
+We’ll use Nebius compute credits to fine-tune and evaluate Dr. GPU’s time-series language model, compare model configurations and run inference for our interactive demo. If credits permit, we’ll also run controlled GPU workloads with known performance bottlenecks to collect telemetry and test whether the model can identify affected GPUs and explain observed performance changes on unseen runs.
