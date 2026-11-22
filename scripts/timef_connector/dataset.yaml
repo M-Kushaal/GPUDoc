@@ -1,0 +1,8 @@
+yaml_schema_version: 1
+dataset_id: gpudoc/telemetry-fixture
+dataset_version: 1.0.0
+name: Dr. GPU synthetic telemetry fixture
+description: Deterministic demonstration windows from the GPUDoc synthetic generator.
+license: CC0-1.0
+domains: [general]
+tags: [synthetic, telemetry]

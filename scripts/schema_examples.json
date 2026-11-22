@@ -1,0 +1,28 @@
+{
+  "reveal": {
+    "time": "timestamp",
+    "time_unit": "datetime",
+    "cadence_s": 0.1,
+    "features": {
+      "gpu_util": {"column": "REPLACE_WITH_EXACT_UTIL_PERCENT_HEADER"},
+      "gpu_power": {"column": "REPLACE_WITH_EXACT_POWER_W_HEADER"}
+    }
+  },
+  "marconi100": {
+    "time": "timestamp",
+    "time_unit": "datetime",
+    "cadence_s": 900,
+    "features": {"node_power": {"column": "REPLACE_WITH_NODE_POWER_MEAN_W_HEADER"}}
+  },
+  "capture": {
+    "time": "timestamp",
+    "time_unit": "datetime",
+    "cadence_s": 1,
+    "features": {
+      "gpu_util": {"column":"util_pct"},
+      "gpu_power": {"column":"power_W"},
+      "gpu_temp": {"column":"temp_C"},
+      "gpu_clock": {"column":"clock_MHz"}
+    }
+  }
+}

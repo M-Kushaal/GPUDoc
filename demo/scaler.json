@@ -1,0 +1,47 @@
+{
+  "reveal/gpu_clock": {
+    "mean": 1365.515210149869,
+    "samples": 5965568,
+    "scale": 78.83845153483041
+  },
+  "reveal/gpu_graphics_clock": {
+    "mean": 1365.5061864491922,
+    "samples": 5965568,
+    "scale": 78.83843941551872
+  },
+  "reveal/gpu_mem_clock": {
+    "mean": 877.0,
+    "samples": 5965568,
+    "scale": 1
+  },
+  "reveal/gpu_mem_temp": {
+    "mean": 63.899269602939185,
+    "samples": 5965568,
+    "scale": 8.099447987873855
+  },
+  "reveal/gpu_mem_used": {
+    "mean": 12975.285791908947,
+    "samples": 5965568,
+    "scale": 5095.436034073557
+  },
+  "reveal/gpu_mem_util": {
+    "mean": 30.094020144714914,
+    "samples": 5965568,
+    "scale": 16.436798850988467
+  },
+  "reveal/gpu_power": {
+    "mean": 153.31835466491543,
+    "samples": 5965568,
+    "scale": 59.246503934677236
+  },
+  "reveal/gpu_temp": {
+    "mean": 64.1225254186469,
+    "samples": 5965568,
+    "scale": 7.456890721463133
+  },
+  "reveal/gpu_util": {
+    "mean": 87.75324678499463,
+    "samples": 5965568,
+    "scale": 23.837535584941886
+  }
+}
