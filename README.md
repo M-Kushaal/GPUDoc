@@ -87,7 +87,14 @@ hf download OpenTSLM/llama-3.2-1b-tsqa-sp model_checkpoint.pt \
 | Waveform factual LoRA | **factual-lora/best.pt** | Live demo checkpoint with encoder, projector, and Llama LoRA weights |
 | Q6 text LoRA | **q6-text-lora/adapter_model.safetensors** and **adapter_config.json** | PEFT adapter for Llama 3.2 1B with verified facts as text input |
 
-The trained artifacts are archived from the H100. The project Hugging Face upload requires a signed-in publisher. If you already have the three trained artifacts, place them at the paths above under **models/gpudoc/**. On the original H100, set **DR_GPU_FACTUAL_CHECKPOINT** to the existing **factual-lora/best.pt** instead.
+Download the three trained artifacts from the [GPUDoc model repository](https://huggingface.co/Kushaal12345/Llama-3.2-1B-GPUDoc). The pinned release includes the model card and checksums.
+
+```bash
+hf download Kushaal12345/Llama-3.2-1B-GPUDoc \
+  --revision b4ee4441818d38378173de7355611d99030bdc1b \
+  --local-dir models/gpudoc
+(cd models/gpudoc && sha256sum -c SHA256SUMS)
+```
 
 ## Data and reproduction
 
